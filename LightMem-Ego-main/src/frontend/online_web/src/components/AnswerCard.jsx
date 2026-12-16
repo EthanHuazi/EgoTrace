@@ -10,7 +10,7 @@ export default function AnswerCard({ answer, loading, latency, queryStatus, answ
       <div className="card-header">
         <div>
           <h2>{t('AI Answer')}</h2>
-          <p className="section-description">{t('LightMem-Ego response')}</p>
+          <p className="section-description">{t('EgoTrace response')}</p>
         </div>
         <div className={`query-pill ${loading ? 'active' : ''}`}>
           <span className="live-dot" />
@@ -46,7 +46,7 @@ export default function AnswerCard({ answer, loading, latency, queryStatus, answ
         ) : (
           <div className="answer-idle">
             <span className="empty-state-icon"><MessageSquareText size={21} strokeWidth={1.6} aria-hidden="true" /></span>
-            <p className="answer-empty-text">{t('Ask a question while LightMem-Ego is watching.')}</p>
+            <p className="answer-empty-text">{t('Ask a question while EgoTrace is watching.')}</p>
           </div>
         )}
       </div>

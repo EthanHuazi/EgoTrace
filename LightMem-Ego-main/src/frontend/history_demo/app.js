@@ -443,7 +443,7 @@ function renderConversation(){
     if(turn.partialAnswer&&!turn.result)body.append(answerNode(turn.partialAnswer));
     if(turn.result){
       const result=turn.result,failed=failedAnswer(result)||turn.status==='failed';
-      const heading=el('div',undefined,'answer-heading');heading.append(el('span','LightMem-Ego'));
+      const heading=el('div',undefined,'answer-heading');heading.append(el('span','EgoTrace'));
       const label=failed?'生成失败':turn.fromHistory&&!turn.detailLoaded&&!result.generation_status?'历史回答':generationLabel(result);
       const meta=uiEl('span',label,'turn-status generation-meta');
       if(/降级/.test(label))meta.classList.add('warning');if(failed)meta.classList.add('error');heading.append(meta);body.append(heading);

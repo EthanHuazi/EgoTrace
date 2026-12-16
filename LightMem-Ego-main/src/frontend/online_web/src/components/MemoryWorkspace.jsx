@@ -21,7 +21,7 @@ export default function MemoryWorkspace() {
   const t = useMemo(() => (text, params) => translateText(language, text, params), [language])
   useEffect(() => {
     document.documentElement.lang = language === 'zh' ? 'zh-CN' : 'en'
-    document.title = `${t('Memories')} · LightMem-Ego`
+    document.title = `${t('Memories')} · EgoTrace`
     try { localStorage.setItem(LANGUAGE_KEY, language) } catch {}
   }, [language, t])
   useEffect(() => {
@@ -38,9 +38,9 @@ export default function MemoryWorkspace() {
   return <LanguageContext.Provider value={{ language, t }}>
     <div className="app-shell">
       <header className="app-topbar">
-        <a className="app-brand" href="/#/collect" aria-label={t('LightMem-Ego home')}>
+        <a className="app-brand" href="/#/collect" aria-label={t('EgoTrace home')}>
           <span className="app-brand-mark"><Database size={18} /></span>
-          <span className="app-brand-copy"><strong>LightMem-Ego</strong><small>{t('Realtime memory workspace')}</small></span>
+          <span className="app-brand-copy"><strong>EgoTrace</strong><small>{t('Realtime memory workspace')}</small></span>
         </a>
         <nav className="app-primary-nav" aria-label={t('Main navigation')}>
           <a href="/#/collect"><Activity size={16} /><span>{t('Collect & Ask')}</span></a>

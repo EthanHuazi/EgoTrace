@@ -25,7 +25,7 @@ export default function AskPanel({ stream, ask, onOpenLive, onReset }) {
           <span>{t('Live')}</span>
         </button>
         <div>
-          <h2>{t('Ask LightMem-Ego')}</h2>
+          <h2>{t('Ask EgoTrace')}</h2>
           <p>{t('Ask about the live video')}</p>
         </div>
         <a

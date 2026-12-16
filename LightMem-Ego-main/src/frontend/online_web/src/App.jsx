@@ -188,9 +188,9 @@ export default function App() {
     <LanguageContext.Provider value={{ language, t }}>
       <div className="app-shell">
         <header className="app-topbar">
-          <a className="app-brand" href="#/collect" aria-label={t("LightMem-Ego home")}>
+          <a className="app-brand" href="#/collect" aria-label={t("EgoTrace home")}>
             <span className="app-brand-mark"><Database size={18} strokeWidth={1.8} /></span>
-            <span className="app-brand-copy"><strong>{t("LightMem-Ego")}</strong><small>{t('Realtime memory workspace')}</small></span>
+            <span className="app-brand-copy"><strong>{t("EgoTrace")}</strong><small>{t('Realtime memory workspace')}</small></span>
           </a>
           <nav className="app-primary-nav" aria-label={t("Main navigation")}>
             <a className={route === 'collect' ? 'active' : ''} href="#/collect" aria-current={route === 'collect' ? 'page' : undefined}>
