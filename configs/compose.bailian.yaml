@@ -1,0 +1,75 @@
+x-bailian-environment: &bailian-environment
+  OPENAI_BASE_URL: &bailian-chat-url "${EM2MEM_BAILIAN_CHAT_URL:-https://dashscope.aliyuncs.com/compatible-mode/v1}"
+  EM2MEM_EXTERNAL_OPENAI_BASE_URL: *bailian-chat-url
+  OPENAI_MODEL: &bailian-llm qwen-plus
+  EM2MEM_EXTERNAL_OPENAI_MODEL: *bailian-llm
+  EM2MEM_MEMORY_MODEL: *bailian-llm
+  EM2MEM_QUERY_LLM_MODEL: *bailian-llm
+  EM2MEM_QUERY_RETRIEVER_MODEL: *bailian-llm
+  EM2MEM_MCUR_ANSWER_MODEL: *bailian-llm
+  EM2MEM_MST_ANSWER_MODEL: *bailian-llm
+  EM2MEM_MST_EPISODIC_MODEL: *bailian-llm
+  EM2MEM_VLM_MODEL: &bailian-vlm qwen3-vl-plus
+  EM2MEM_QUERY_RESPOND_MODEL: *bailian-vlm
+  EM2MEM_RESPOND_MODEL: *bailian-vlm
+  EM2MEM_MST_REFINE_MODEL: *bailian-vlm
+  EM2MEM_LOCAL_LLM_ENABLED: "0"
+  EM2MEM_LLM_PROFILE_OVERRIDE: remote
+  EM2MEM_OPENAI_FORCE_CHAT_COMPLETIONS: "1"
+  EM2MEM_OPENAI_TIMEOUT_SECONDS: "90"
+  EM2MEM_OPENAI_CONNECT_TIMEOUT_SECONDS: "10"
+  EM2MEM_CHAT_COMPLETIONS_FALLBACK_ATTEMPTS: "1"
+  EM2MEM_MEMORY_LLM_RETRIES: "1"
+  EM2MEM_SEMANTIC_LLM_RETRIES: "1"
+  EM2MEM_QUERY_ANSWER_RETRIES: "1"
+  EM2MEM_MST_EPISODIC_RETRIES: "1"
+  EM2MEM_VLM_TIMEOUT: "90"
+  EM2MEM_EVIDENCE_CAPTION_BACKEND: openai
+  EM2MEM_MST_REFINE_BACKEND: openai
+  EM2MEM_MST_EPISODIC_BACKEND: openai
+  EM2MEM_MEMORY_GENERATION_BACKEND: llm
+  EM2MEM_PREPROCESS_ASR_BACKEND: xfyun
+  EM2MEM_AUDIO_ASR_BACKEND: xfyun
+  EM2MEM_STREAM_ASR_BACKEND: xfyun
+  EM2MEM_VOICE_QUESTION_ASR_BACKEND: xfyun
+  EM2MEM_SKIP_ASR: "0"
+  EM2MEM_TEXT_EMBED_BACKEND: bailian
+  EM2MEM_TEXT_EMBED_MODEL: text-embedding-v4
+  EM2MEM_VISUAL_BACKEND: bailian
+  EM2MEM_VIS_EMBED_MODEL: &bailian-visual tongyi-embedding-vision-plus-2026-03-06
+  EM2MEM_VLM2VEC_MODEL_PATH: *bailian-visual
+  EM2MEM_VLM2VEC_DEVICE: cpu
+  EM2MEM_SKIP_VISUAL_EMBEDDING: "0"
+  EM2MEM_AUTO_VISUAL_EMBEDDING: "1"
+  HF_HUB_OFFLINE: "1"
+  TRANSFORMERS_OFFLINE: "1"
+
+services:
+  backend-api:
+    image: lightmem-ego-backend-amd64:812e83c-bailian
+    environment: *bailian-environment
+    volumes: !override
+      - bailian-sessions:/app/backend/online_sessions
+      - bailian-tasks:/app/backend/online_tasks
+      - bailian-aborted:/app/backend/online_tasks_aborted
+      - bailian-runtime:/app/backend/runtime
+      - bailian-logs:/app/backend/logs
+  backend-workers:
+    image: lightmem-ego-backend-amd64:812e83c-bailian
+    environment: *bailian-environment
+    volumes: !override
+      - bailian-sessions:/app/backend/online_sessions
+      - bailian-tasks:/app/backend/online_tasks
+      - bailian-aborted:/app/backend/online_tasks_aborted
+      - bailian-runtime:/app/backend/runtime
+      - bailian-logs:/app/backend/logs
+  frontend:
+    image: lightmem-ego-frontend:latest
+    build: !reset null
+
+volumes:
+  bailian-sessions:
+  bailian-tasks:
+  bailian-aborted:
+  bailian-runtime:
+  bailian-logs:

@@ -1,0 +1,114 @@
+{
+  "Q01": {
+    "correctness": 0,
+    "error_analysis": "找到了盒子和身前的花纹物件，回答为软垫或包，未识别为作为放置物的矮凳。"
+  },
+  "Q02": {
+    "correctness": 1,
+    "error_analysis": "门边靠墙与参考答案的门边墙角位置一致。"
+  },
+  "Q03": {
+    "correctness": 0,
+    "error_analysis": "未找回黑板提议，模型以无法确认说话人为由弃答。"
+  },
+  "Q04": {
+    "correctness": 0,
+    "error_analysis": "虽命中证据片段，回答仍称无法确定，遗漏每个人下面写一个名字。"
+  },
+  "Q05": {
+    "correctness": 0,
+    "error_analysis": "仅说出了长纸箱靠墙；遗漏把蓝白盒搁在矮凳及带到卧室床边，并将中段误识别为展开棕纸箱。"
+  },
+  "Q06": {
+    "correctness": 0,
+    "error_analysis": "没有复述任务完成或两个板书相关的提议，以无法确认人物为由弃答。"
+  },
+  "Q07": {
+    "correctness": 1,
+    "error_analysis": "准确识别铺红白格桌布的长木桌，即餐桌。"
+  },
+  "Q08": {
+    "correctness": 1,
+    "error_analysis": "准确识别花束在红白格桌布的长木餐桌上。"
+  },
+  "Q09": {
+    "correctness": 0,
+    "error_analysis": "证据中看到花束，但答复以无法确定说话人为由弃答，没有给出芍药。"
+  },
+  "Q10": {
+    "correctness": 0,
+    "error_analysis": "未取到能支持户外捡叶子及手工点子的对话证据，弃答。"
+  },
+  "Q11": {
+    "correctness": 0,
+    "error_analysis": "说出搬放纸箱，遗漏摆正且未确认 Jake 操作摄像头，未覆盖三项中的两项。"
+  },
+  "Q12": {
+    "correctness": 0,
+    "error_analysis": "没有复述压花或叶子手工两类点子。"
+  },
+  "Q13": {
+    "correctness": 1,
+    "error_analysis": "明确答出红白格桌布覆盖的长方形桌子，地点正确。"
+  },
+  "Q14": {
+    "correctness": 0,
+    "error_analysis": "未识别充电器的交还及接收人 Alice，弃答。"
+  },
+  "Q15": {
+    "correctness": 0,
+    "error_analysis": "没有复述 Alice 认为几个人一起玩也可以。"
+  },
+  "Q16": {
+    "correctness": 0,
+    "error_analysis": "未识别出对话中的稻草，弃答。"
+  },
+  "Q17": {
+    "correctness": 0,
+    "error_analysis": "正确概括多人拼图，但把插曲替换为手离开桌面，遗漏离桌处理并交还充电器。"
+  },
+  "Q19": {
+    "correctness": 0,
+    "error_analysis": "返回弃答，未识别随后移动的是有字的白板。"
+  },
+  "Q20": {
+    "correctness": 0,
+    "error_analysis": "提及纸箱曾在地板上，但最终否认能确认放置位置，没有把地板作为答案。"
+  },
+  "Q21": {
+    "correctness": 0,
+    "error_analysis": "没有给出送来的物品是粉笔。"
+  },
+  "Q22": {
+    "correctness": 0,
+    "error_analysis": "没有复述调整角度时有点卡住。"
+  },
+  "Q23": {
+    "correctness": 0,
+    "error_analysis": "描述了初始支架组装，后续主要概括为调整和翻面，未说出移动架子再走去移动白板的关键动作顺序。"
+  },
+  "Q25": {
+    "correctness": 0,
+    "error_analysis": "命中原片段但弃答，未识别白板下沿的笔托。"
+  },
+  "Q26": {
+    "correctness": 0,
+    "error_analysis": "将微波炉位置判为台面，遗漏微波炉叠放在烤箱上。"
+  },
+  "Q27": {
+    "correctness": 0,
+    "error_analysis": "命中报菜名片段但没有复述京味卤煮。"
+  },
+  "Q28": {
+    "correctness": 0,
+    "error_analysis": "未识别巧克力放冰箱的对白，弃答。"
+  },
+  "Q29": {
+    "correctness": 0,
+    "error_analysis": "提到操作电器的场景，但没有答出参考动作顺序，以人物身份不明为由弃答。"
+  },
+  "Q30": {
+    "correctness": 0,
+    "error_analysis": "描述了微波炉调整，却没有复述报午饭菜名及巧克力放冰箱，且把待处理电器猜为小冰箱。"
+  }
+}

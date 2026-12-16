@@ -1,0 +1,10 @@
+services:
+  backend-api:
+    environment:
+      EM2MEM_PROVIDER_USAGE_LOG: /app/backend/logs/level1-provider-usage.jsonl
+      EM2MEM_UPLOAD_CAPTION_WORKERS: "3"
+      EM2MEM_BAILIAN_RETRY_EMBED_CONNECTION: "1"
+  backend-workers:
+    environment:
+      EM2MEM_PROVIDER_USAGE_LOG: /app/backend/logs/level1-provider-usage.jsonl
+      EM2MEM_REFINE_MAX_CONCURRENCY: "1"

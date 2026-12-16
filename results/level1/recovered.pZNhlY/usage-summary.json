@@ -1,0 +1,84 @@
+{
+  "models": {
+    "qwen3.5-plus-2026-04-20": {
+      "requests": 14,
+      "ok": 0,
+      "failed": {
+        "404": 14
+      },
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cached_tokens": 0,
+      "cny": "0",
+      "operations": {
+        "chat.completions:forced": 14
+      }
+    },
+    "tongyi-embedding-vision-plus-2026-03-06": {
+      "requests": 6,
+      "ok": 6,
+      "failed": {},
+      "input_tokens": 24182,
+      "output_tokens": 0,
+      "cached_tokens": 0,
+      "cny": "0.0120910",
+      "operations": {
+        "visual_embedding:multi_images": 3,
+        "visual_embedding:image": 2,
+        "visual_embedding:text": 1
+      }
+    },
+    "text-embedding-v4": {
+      "requests": 28,
+      "ok": 28,
+      "failed": {},
+      "input_tokens": 13666,
+      "output_tokens": 0,
+      "cached_tokens": 0,
+      "cny": "0.0068330",
+      "operations": {
+        "text_embedding": 28
+      }
+    },
+    "qwen3.5-plus": {
+      "requests": 14,
+      "ok": 0,
+      "failed": {
+        "404": 14
+      },
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cached_tokens": 0,
+      "cny": "0",
+      "operations": {
+        "chat.completions:forced": 14
+      }
+    },
+    "qwen-plus": {
+      "requests": 16,
+      "ok": 16,
+      "failed": {},
+      "input_tokens": 8467,
+      "output_tokens": 1873,
+      "cached_tokens": 384,
+      "cny": "0.01027384",
+      "operations": {
+        "availability_probe": 1,
+        "chat.completions:forced": 15
+      }
+    },
+    "qwen3-vl-plus": {
+      "requests": 2,
+      "ok": 2,
+      "failed": {},
+      "input_tokens": 9781,
+      "output_tokens": 394,
+      "cached_tokens": 0,
+      "cny": "0.013721",
+      "operations": {
+        "chat.completions:stream": 2
+      }
+    }
+  },
+  "total_public_price_estimate_cny": "0.04291884"
+}

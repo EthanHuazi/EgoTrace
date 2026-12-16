@@ -1,0 +1,7 @@
+services:
+  backend-api:
+    image: lightmem-ego-backend-amd64:812e83c
+    build: !reset null
+  backend-workers:
+    image: lightmem-ego-backend-amd64:812e83c
+    build: !reset null

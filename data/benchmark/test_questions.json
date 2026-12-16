@@ -1,0 +1,1213 @@
+[
+  {
+    "question_id": "Q01",
+    "video_id": "video_01",
+    "category": "Object Finding",
+    "question": "在餐桌旁，Jake 把蓝白盒子暂时搁在身前的什么东西上？",
+    "ground_truth": "搁在他身前有花纹的小凳子上。",
+    "evidence_intervals": [
+      {
+        "start_ms": 80566,
+        "end_ms": 83166
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_11230000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 410
+      }
+    ],
+    "verification_status": "verified_video",
+    "review_note": "80.5–83.2 秒可见蓝白盒搁在 Jake 两膝间的花纹矮凳上。移除题干中不影响答案的掌声线索。",
+    "audio_review_windows": []
+  },
+  {
+    "question_id": "Q02",
+    "video_id": "video_01",
+    "category": "Object Finding",
+    "question": "Jake 把长条纸箱搬到投影幕附近后，把它放在了哪里？",
+    "ground_truth": "放在投影幕旁、门边的墙角。",
+    "evidence_intervals": [
+      {
+        "start_ms": 132500,
+        "end_ms": 135500
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_11240000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 434
+      }
+    ],
+    "verification_status": "verified_video",
+    "review_note": "132.5–134.5 秒先看到手持长纸箱，随后转向门边、投影幕旁墙角放下。证据向前补齐搬近和落放过程。",
+    "audio_review_windows": []
+  },
+  {
+    "question_id": "Q03",
+    "video_id": "video_01",
+    "category": "Conversation Recall",
+    "question": "Jake 提议可以在哪里写一写？",
+    "ground_truth": "在黑板上。",
+    "evidence_intervals": [
+      {
+        "start_ms": 100133,
+        "end_ms": 101566
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_11233000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 369
+      }
+    ],
+    "verification_status": "verified_human_audio",
+    "review_note": "保留“黑板”这一发言用词。画面中的板面为白色，不能用画面颜色替代对话原词。",
+    "audio_review_windows": [
+      {
+        "start_ms": 96000,
+        "end_ms": 107000
+      }
+    ]
+  },
+  {
+    "question_id": "Q04",
+    "video_id": "video_01",
+    "category": "Conversation Recall",
+    "question": "Jake 建议在每个人下面写什么？",
+    "ground_truth": "每个人下面写一个名字。",
+    "evidence_intervals": [
+      {
+        "start_ms": 358433,
+        "end_ms": 360700
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_11273000",
+      "DAY1_A1_JAKE_11280000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 476
+      }
+    ],
+    "verification_status": "verified_human_audio",
+    "review_note": "画面显示对板书的指示动作，评估事实为每个人下面写一个名字。",
+    "audio_review_windows": [
+      {
+        "start_ms": 351000,
+        "end_ms": 365000
+      }
+    ]
+  },
+  {
+    "question_id": "Q05",
+    "video_id": "video_01",
+    "category": "Life Summary",
+    "question": "从餐桌旁到卧室再回到公共区域，Jake 先后怎样处理蓝白盒和长条纸箱？",
+    "ground_truth": "先把蓝白盒搁在身前的矮凳上，随后把蓝白盒带进卧室、来到床边，后来把长条纸箱放到投影幕旁的墙角。",
+    "evidence_intervals": [
+      {
+        "start_ms": 80566,
+        "end_ms": 83166
+      },
+      {
+        "start_ms": 107000,
+        "end_ms": 110500
+      },
+      {
+        "start_ms": 132500,
+        "end_ms": 135500
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_11230000",
+      "DAY1_A1_JAKE_11233000",
+      "DAY1_A1_JAKE_11240000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 410
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 420
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 434
+      }
+    ],
+    "verification_status": "verified_video",
+    "review_note": "80.5–83.2 秒见盒子和矮凳，107.0–110.5 秒见蓝白盒被带入卧室床边，132.5–135.5 秒见长条纸箱被搬到墙角。床边的最终落点不清，删去“放到桌上”。",
+    "audio_review_windows": []
+  },
+  {
+    "question_id": "Q06",
+    "video_id": "video_01",
+    "category": "Life Summary",
+    "question": "概括这段中 Jake 宣布任务完成后，与板书有关的活动。",
+    "ground_truth": "Jake 说完成了第一次任务，提出可以在黑板上写，接着看到 Shure 写东西，并建议在每个人下面写一个名字。",
+    "evidence_intervals": [
+      {
+        "start_ms": 76700,
+        "end_ms": 78933
+      },
+      {
+        "start_ms": 100133,
+        "end_ms": 101566
+      },
+      {
+        "start_ms": 344133,
+        "end_ms": 346733
+      },
+      {
+        "start_ms": 358433,
+        "end_ms": 360700
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_11230000",
+      "DAY1_A1_JAKE_11233000",
+      "DAY1_A1_JAKE_11273000",
+      "DAY1_A1_JAKE_11280000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 356
+      },
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 369
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 537
+      },
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 476
+      }
+    ],
+    "verification_status": "verified_human_audio",
+    "review_note": "画面确认 343–347 秒有人在板前写字。任务完成、板书提议、名字提议依赖对白，人名沿用官方标注。",
+    "audio_review_windows": [
+      {
+        "start_ms": 73000,
+        "end_ms": 80000
+      },
+      {
+        "start_ms": 96000,
+        "end_ms": 105000
+      },
+      {
+        "start_ms": 339000,
+        "end_ms": 349000
+      },
+      {
+        "start_ms": 351000,
+        "end_ms": 365000
+      }
+    ]
+  },
+  {
+    "question_id": "Q07",
+    "video_id": "video_02",
+    "category": "Object Finding",
+    "question": "Jake 把抱着的纸箱放到了哪张桌子上？",
+    "ground_truth": "餐桌上。",
+    "evidence_intervals": [
+      {
+        "start_ms": 96066,
+        "end_ms": 98466
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_11343000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 722
+      }
+    ],
+    "verification_status": "verified_video",
+    "review_note": "95.6–100.3 秒可见纸箱被带至红白格餐桌并落在近侧桌面。",
+    "audio_review_windows": []
+  },
+  {
+    "question_id": "Q08",
+    "video_id": "video_02",
+    "category": "Object Finding",
+    "question": "Jake 看见的花束摆在哪里？",
+    "ground_truth": "餐桌上。",
+    "evidence_intervals": [
+      {
+        "start_ms": 286866,
+        "end_ms": 289300
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_11373000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 838
+      }
+    ],
+    "verification_status": "verified_video",
+    "review_note": "286.4–290.0 秒可见花束平放在红白格餐桌上。",
+    "audio_review_windows": []
+  },
+  {
+    "question_id": "Q09",
+    "video_id": "video_02",
+    "category": "Conversation Recall",
+    "question": "Katrina 说自己买了哪一种花？",
+    "ground_truth": "芍药。",
+    "evidence_intervals": [
+      {
+        "start_ms": 109266,
+        "end_ms": 111500
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_11343000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 638
+      }
+    ],
+    "verification_status": "verified_human_audio",
+    "review_note": "花的品种需要由发言确认。",
+    "audio_review_windows": [
+      {
+        "start_ms": 103000,
+        "end_ms": 117000
+      }
+    ]
+  },
+  {
+    "question_id": "Q10",
+    "video_id": "video_02",
+    "category": "Conversation Recall",
+    "question": "讨论手工活动时，Katrina 提议在户外捡什么，并提到可以制作什么？",
+    "ground_truth": "捡叶子，可以把叶子拼成画，也谈到了做书签。",
+    "evidence_intervals": [
+      {
+        "start_ms": 315700,
+        "end_ms": 317133
+      },
+      {
+        "start_ms": 317133,
+        "end_ms": 318700
+      },
+      {
+        "start_ms": 318700,
+        "end_ms": 320533
+      },
+      {
+        "start_ms": 321433,
+        "end_ms": 323900
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_11380000"
+    ],
+    "source_type": "adapted_official",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 712
+      },
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 713
+      },
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 715
+      },
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 717
+      },
+      {
+        "path": "EgoLifeQA/EgoLifeQA_A1_JAKE.json",
+        "official_question_id": "5"
+      }
+    ],
+    "verification_status": "verified_human_audio",
+    "review_note": "答案包含捡叶子、把叶子拼成画、谈到制作书签。",
+    "audio_review_windows": [
+      {
+        "start_ms": 310000,
+        "end_ms": 330000
+      }
+    ]
+  },
+  {
+    "question_id": "Q11",
+    "video_id": "video_02",
+    "category": "Life Summary",
+    "question": "概括这一段中 Jake 对纸箱和摄像头做了什么。",
+    "ground_truth": "先把纸箱抱到餐桌上并摆正，之后用手摆弄摄像头。",
+    "evidence_intervals": [
+      {
+        "start_ms": 96066,
+        "end_ms": 98466
+      },
+      {
+        "start_ms": 98700,
+        "end_ms": 99600
+      },
+      {
+        "start_ms": 188766,
+        "end_ms": 190700
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_11343000",
+      "DAY1_A1_JAKE_11360000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 722
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 723
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 778
+      }
+    ],
+    "verification_status": "verified_video",
+    "review_note": "96–100 秒见纸箱移到餐桌近侧并调整，188–191 秒见 Jake 在门框旁用双手调整小摄像头。",
+    "audio_review_windows": []
+  },
+  {
+    "question_id": "Q12",
+    "video_id": "video_02",
+    "category": "Life Summary",
+    "question": "概括 Katrina 提出的两种植物材料手工点子。",
+    "ground_truth": "花瓣可以做压花，户外收集的叶子可以拼成画或制作书签。",
+    "evidence_intervals": [
+      {
+        "start_ms": 148366,
+        "end_ms": 149900
+      },
+      {
+        "start_ms": 315700,
+        "end_ms": 317133
+      },
+      {
+        "start_ms": 317133,
+        "end_ms": 318700
+      },
+      {
+        "start_ms": 318700,
+        "end_ms": 320533
+      },
+      {
+        "start_ms": 321433,
+        "end_ms": 323900
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_11350000",
+      "DAY1_A1_JAKE_11380000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 654
+      },
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 712
+      },
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 713
+      },
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 715
+      },
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_11000000.srt",
+        "srt_cue": 717
+      }
+    ],
+    "verification_status": "verified_human_audio",
+    "review_note": "分两处核对花瓣压花与落叶手工。",
+    "audio_review_windows": [
+      {
+        "start_ms": 138000,
+        "end_ms": 155000
+      },
+      {
+        "start_ms": 310000,
+        "end_ms": 330000
+      }
+    ]
+  },
+  {
+    "question_id": "Q13",
+    "video_id": "video_03",
+    "category": "Object Finding",
+    "question": "Jake 刚开始在什么家具上摆弄拼图？",
+    "ground_truth": "桌子上。",
+    "evidence_intervals": [
+      {
+        "start_ms": 39433,
+        "end_ms": 40800
+      },
+      {
+        "start_ms": 43600,
+        "end_ms": 45833
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_12273000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_12000000.srt",
+        "srt_cue": 826
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_12000000.srt",
+        "srt_cue": 828
+      }
+    ],
+    "verification_status": "verified_video",
+    "review_note": "38.9–46.5 秒可见多人在红白格餐桌上操作拼图片。",
+    "audio_review_windows": []
+  },
+  {
+    "question_id": "Q14",
+    "video_id": "video_03",
+    "category": "Object Finding",
+    "question": "Jake 从桌边起身摆弄充电器后，把它交还给了谁？",
+    "ground_truth": "Alice。",
+    "evidence_intervals": [
+      {
+        "start_ms": 265100,
+        "end_ms": 266666
+      },
+      {
+        "start_ms": 271466,
+        "end_ms": 272933
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_12310000",
+      "DAY1_A1_JAKE_12313000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_12000000.srt",
+        "srt_cue": 945
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_12000000.srt",
+        "srt_cue": 948
+      }
+    ],
+    "verification_status": "verified_video",
+    "review_note": "265.9 秒可见白色充电器，271.0–272.2 秒可见向白衣同伴交还；Alice 的名字沿用官方事件标注。",
+    "audio_review_windows": []
+  },
+  {
+    "question_id": "Q15",
+    "video_id": "video_03",
+    "category": "Conversation Recall",
+    "question": "Alice 对几个人一起玩这件事怎么说？",
+    "ground_truth": "她觉得几个人一起玩也可以。",
+    "evidence_intervals": [
+      {
+        "start_ms": 197866,
+        "end_ms": 200566
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_12300000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_12000000.srt",
+        "srt_cue": 849
+      }
+    ],
+    "verification_status": "verified_human_audio",
+    "review_note": "画面中多人围桌，仍需确认 Alice 说的是可以几个人一起玩。",
+    "audio_review_windows": [
+      {
+        "start_ms": 191000,
+        "end_ms": 207000
+      }
+    ]
+  },
+  {
+    "question_id": "Q16",
+    "video_id": "video_03",
+    "category": "Conversation Recall",
+    "question": "看到水牛图案时，Jake 对它下面的什么东西感到疑惑？",
+    "ground_truth": "稻草，他问为什么水牛下面会长稻草。",
+    "evidence_intervals": [
+      {
+        "start_ms": 383900,
+        "end_ms": 386533
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_12330000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_12000000.srt",
+        "srt_cue": 925
+      }
+    ],
+    "verification_status": "verified_human_audio",
+    "review_note": "题目考查 Jake 问到的稻草，图案细节不要求从画面单独识别。",
+    "audio_review_windows": [
+      {
+        "start_ms": 378000,
+        "end_ms": 392000
+      }
+    ]
+  },
+  {
+    "question_id": "Q17",
+    "video_id": "video_03",
+    "category": "Life Summary",
+    "question": "概括 Jake 在这段中的主要活动，带上一次离开拼图的插曲。",
+    "ground_truth": "在桌边和大家拼图，中途起身去拿、摆弄充电器并还给 Alice，之后继续摆弄拼图。",
+    "evidence_intervals": [
+      {
+        "start_ms": 43600,
+        "end_ms": 45833
+      },
+      {
+        "start_ms": 260266,
+        "end_ms": 261300
+      },
+      {
+        "start_ms": 265100,
+        "end_ms": 266666
+      },
+      {
+        "start_ms": 271466,
+        "end_ms": 272933
+      },
+      {
+        "start_ms": 372733,
+        "end_ms": 373900
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_12273000",
+      "DAY1_A1_JAKE_12310000",
+      "DAY1_A1_JAKE_12313000",
+      "DAY1_A1_JAKE_12330000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_12000000.srt",
+        "srt_cue": 828
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_12000000.srt",
+        "srt_cue": 941
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_12000000.srt",
+        "srt_cue": 945
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_12000000.srt",
+        "srt_cue": 948
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_12000000.srt",
+        "srt_cue": 1016
+      }
+    ],
+    "verification_status": "verified_video",
+    "review_note": "44.7 秒为桌边拼图，260.8–272.2 秒离开原站位并处理、交还充电器，373.3 秒回到拼图桌。",
+    "audio_review_windows": []
+  },
+  {
+    "question_id": "Q18",
+    "video_id": "video_03",
+    "category": "Life Summary",
+    "question": "概括 12:31 左右 Jake 从桌边起身后做的几件事。",
+    "ground_truth": "Jake 起身向左走，拿起并摆弄充电器，然后把它还给 Alice，随后走到 Katrina 面前。",
+    "evidence_intervals": [
+      {
+        "start_ms": 260266,
+        "end_ms": 261300
+      },
+      {
+        "start_ms": 261466,
+        "end_ms": 262433
+      },
+      {
+        "start_ms": 265100,
+        "end_ms": 266666
+      },
+      {
+        "start_ms": 269466,
+        "end_ms": 270833
+      },
+      {
+        "start_ms": 271466,
+        "end_ms": 272933
+      },
+      {
+        "start_ms": 274833,
+        "end_ms": 275833
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_12310000",
+      "DAY1_A1_JAKE_12313000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_12000000.srt",
+        "srt_cue": 941
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_12000000.srt",
+        "srt_cue": 942
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_12000000.srt",
+        "srt_cue": 945
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_12000000.srt",
+        "srt_cue": 947
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_12000000.srt",
+        "srt_cue": 948
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_12000000.srt",
+        "srt_cue": 950
+      }
+    ],
+    "verification_status": "verified_video",
+    "review_note": "260.8–262 秒离开桌边向左走，265.9–272.2 秒接触并交还充电器，275.3 秒走到另一位同伴面前；人名沿用官方事件标注。",
+    "audio_review_windows": []
+  },
+  {
+    "question_id": "Q19",
+    "video_id": "video_04",
+    "category": "Object Finding",
+    "question": "Jake 扶动架子后，又走过去移动了哪件物品？",
+    "ground_truth": "有字的白板。",
+    "evidence_intervals": [
+      {
+        "start_ms": 197966,
+        "end_ms": 199166
+      },
+      {
+        "start_ms": 207766,
+        "end_ms": 210466
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_13160000",
+      "DAY1_A1_JAKE_13163000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 470
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 477
+      }
+    ],
+    "verification_status": "verified_video",
+    "review_note": "198.6 秒见带字白板和架子转动；207.3–211.1 秒见 Jake 走近并推动白板。",
+    "audio_review_windows": []
+  },
+  {
+    "question_id": "Q20",
+    "video_id": "video_04",
+    "category": "Object Finding",
+    "question": "Jake 摆弄长条纸箱后，把它放到了哪里？",
+    "ground_truth": "放到了地板上。",
+    "evidence_intervals": [
+      {
+        "start_ms": 58600,
+        "end_ms": 60950
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_13133000",
+      "DAY1_A1_JAKE_13140000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 391
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 392
+      }
+    ],
+    "verification_status": "verified_video",
+    "review_note": "59.0–60.9 秒可见长条纸箱从倾斜变为平放在木地板上，双手移开。将二选一题干改为明确的放置位置。",
+    "audio_review_windows": []
+  },
+  {
+    "question_id": "Q21",
+    "video_id": "video_04",
+    "category": "Conversation Recall",
+    "question": "Jake 说送来的东西里有几根什么？",
+    "ground_truth": "粉笔。",
+    "evidence_intervals": [
+      {
+        "start_ms": 164400,
+        "end_ms": 167866
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_13153000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 338
+      }
+    ],
+    "verification_status": "verified_human_audio",
+    "review_note": "核对发言是粉笔，题干询问物品种类，评分不要求具体数量。",
+    "audio_review_windows": [
+      {
+        "start_ms": 158000,
+        "end_ms": 173000
+      }
+    ]
+  },
+  {
+    "question_id": "Q22",
+    "video_id": "video_04",
+    "category": "Conversation Recall",
+    "question": "Lucia 提到什么地方似乎有点卡住？",
+    "ground_truth": "角度好像有点卡住。",
+    "evidence_intervals": [
+      {
+        "start_ms": 177166,
+        "end_ms": 179366
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_13153000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 344
+      }
+    ],
+    "verification_status": "verified_human_audio",
+    "review_note": "画面确认在调整板架，答案是角度稍微卡住。",
+    "audio_review_windows": [
+      {
+        "start_ms": 172000,
+        "end_ms": 186000
+      }
+    ]
+  },
+  {
+    "question_id": "Q23",
+    "video_id": "video_04",
+    "category": "Life Summary",
+    "question": "按顺序概括 Jake 围绕架子和白板所做的事。",
+    "ground_truth": "他先低头安装杆子，后来移动架子，接着向前走去移动白板。",
+    "evidence_intervals": [
+      {
+        "start_ms": 19800,
+        "end_ms": 22766
+      },
+      {
+        "start_ms": 195166,
+        "end_ms": 196200
+      },
+      {
+        "start_ms": 207766,
+        "end_ms": 210466
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_13130000",
+      "DAY1_A1_JAKE_13160000",
+      "DAY1_A1_JAKE_13163000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 367
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 468
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 477
+      }
+    ],
+    "verification_status": "verified_video",
+    "review_note": "19.3–23.4 秒见抓住竖杆安装；195–197 秒扶动架子；207–211 秒再走近移动白板。",
+    "audio_review_windows": []
+  },
+  {
+    "question_id": "Q24",
+    "video_id": "video_04",
+    "category": "Life Summary",
+    "question": "概括 Jake 在 13:16 到 13:18 左右的主要举动。",
+    "ground_truth": "先移动架子与白板，随后拿出并操作手机。",
+    "evidence_intervals": [
+      {
+        "start_ms": 197966,
+        "end_ms": 199166
+      },
+      {
+        "start_ms": 207766,
+        "end_ms": 210466
+      },
+      {
+        "start_ms": 301600,
+        "end_ms": 304733
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_13160000",
+      "DAY1_A1_JAKE_13163000",
+      "DAY1_A1_JAKE_13180000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 470
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 477
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 527
+      }
+    ],
+    "verification_status": "verified_video",
+    "review_note": "197–211 秒见架子及白板先后移动，301–305 秒见 Jake 拿出并操作手机。",
+    "audio_review_windows": []
+  },
+  {
+    "question_id": "Q25",
+    "video_id": "video_05",
+    "category": "Object Finding",
+    "question": "Jake 把手里的笔放在白板的什么位置？",
+    "ground_truth": "放在白板下沿的托槽上。",
+    "evidence_intervals": [
+      {
+        "start_ms": 18100,
+        "end_ms": 19000
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_13340000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 1074
+      }
+    ],
+    "verification_status": "verified_video",
+    "review_note": "18.15–18.9 秒见手把笔移到白板底边并放在托槽处。前移证据起点以覆盖落放动作。",
+    "audio_review_windows": []
+  },
+  {
+    "question_id": "Q26",
+    "video_id": "video_05",
+    "category": "Object Finding",
+    "question": "Jake 和 Tasha 摆弄微波炉后，微波炉被放到了哪件电器的上面？",
+    "ground_truth": "烤箱上。",
+    "evidence_intervals": [
+      {
+        "start_ms": 348066,
+        "end_ms": 350733
+      },
+      {
+        "start_ms": 360300,
+        "end_ms": 365000
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_13393000",
+      "DAY1_A1_JAKE_13400000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 1254
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 1258
+      }
+    ],
+    "verification_status": "verified_video",
+    "review_note": "348–351 秒见 Jake 抱着微波炉、Tasha 在旁操作；364 秒可清楚看到微波炉叠在烤箱上，故延长证据区间。",
+    "audio_review_windows": []
+  },
+  {
+    "question_id": "Q27",
+    "video_id": "video_05",
+    "category": "Conversation Recall",
+    "question": "Shure 报午饭选项时，在寿司和红烧肉之后还提到了哪道菜？",
+    "ground_truth": "京味卤煮（张记京味卤煮）。",
+    "evidence_intervals": [
+      {
+        "start_ms": 173766,
+        "end_ms": 177600
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_13363000"
+    ],
+    "source_type": "adapted_official",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 877
+      },
+      {
+        "path": "EgoLifeQA/EgoLifeQA_A1_JAKE.json",
+        "official_question_id": "24"
+      }
+    ],
+    "verification_status": "verified_human_audio",
+    "review_note": "官方是选择题，录音字幕还列出寿司和红烧肉。收窄为问名单第三项，保留官方题 ID 24。",
+    "audio_review_windows": [
+      {
+        "start_ms": 164000,
+        "end_ms": 187000
+      }
+    ]
+  },
+  {
+    "question_id": "Q28",
+    "video_id": "video_05",
+    "category": "Conversation Recall",
+    "question": "Tasha 建议把巧克力放在哪里？",
+    "ground_truth": "放在冰箱里。",
+    "evidence_intervals": [
+      {
+        "start_ms": 578166,
+        "end_ms": 579933
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_13433000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 1029
+      }
+    ],
+    "verification_status": "verified_human_audio",
+    "review_note": "核对 Tasha 建议把巧克力放冰箱。",
+    "audio_review_windows": [
+      {
+        "start_ms": 573000,
+        "end_ms": 586000
+      }
+    ]
+  },
+  {
+    "question_id": "Q29",
+    "video_id": "video_05",
+    "category": "Life Summary",
+    "question": "按顺序概括 Jake 和 Tasha 摆弄厨房电器时做了哪些事。",
+    "ground_truth": "Jake 先放下烤箱，之后抱着微波炉让 Tasha 一起摆弄，再把微波炉放到烤箱上，最后两人继续处理微波炉旁的线缆。",
+    "evidence_intervals": [
+      {
+        "start_ms": 303000,
+        "end_ms": 304300
+      },
+      {
+        "start_ms": 348066,
+        "end_ms": 350733
+      },
+      {
+        "start_ms": 360300,
+        "end_ms": 365000
+      },
+      {
+        "start_ms": 370566,
+        "end_ms": 374500
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_13390000",
+      "DAY1_A1_JAKE_13393000",
+      "DAY1_A1_JAKE_13400000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 1233
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 1254
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 1258
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 1261
+      }
+    ],
+    "verification_status": "verified_video",
+    "review_note": "303 秒附近放下烤箱，349 秒附近共同摆弄微波炉，364 秒见上下叠放，374 秒画面可见同伴提起线缆。把“寻找”改为可见的处理线缆。",
+    "audio_review_windows": []
+  },
+  {
+    "question_id": "Q30",
+    "video_id": "video_05",
+    "category": "Life Summary",
+    "question": "概括这段中与用餐和厨房整理有关的交流和行动。",
+    "ground_truth": "大家谈午饭，Shure 报菜名；Jake 和 Tasha 处理烤箱、微波炉；Tasha 提到巧克力可以放冰箱。",
+    "evidence_intervals": [
+      {
+        "start_ms": 146766,
+        "end_ms": 147566
+      },
+      {
+        "start_ms": 173766,
+        "end_ms": 177600
+      },
+      {
+        "start_ms": 348066,
+        "end_ms": 350733
+      },
+      {
+        "start_ms": 360300,
+        "end_ms": 365000
+      },
+      {
+        "start_ms": 578166,
+        "end_ms": 579933
+      }
+    ],
+    "original_clip_ids": [
+      "DAY1_A1_JAKE_13360000",
+      "DAY1_A1_JAKE_13363000",
+      "DAY1_A1_JAKE_13393000",
+      "DAY1_A1_JAKE_13400000",
+      "DAY1_A1_JAKE_13433000"
+    ],
+    "source_type": "annotation_derived",
+    "source_reference": [
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 863
+      },
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 877
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 1254
+      },
+      {
+        "path": "EgoLifeCap/DenseCaption/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 1258
+      },
+      {
+        "path": "EgoLifeCap/Transcript/A1_JAKE/DAY1/A1_JAKE_DAY1_13000000.srt",
+        "srt_cue": 1029
+      }
+    ],
+    "verification_status": "verified_human_audio",
+    "review_note": "厨房里两人摆弄、叠放电器的动作已从画面确认；报菜名、放巧克力的建议依赖对白。",
+    "audio_review_windows": [
+      {
+        "start_ms": 140000,
+        "end_ms": 155000
+      },
+      {
+        "start_ms": 164000,
+        "end_ms": 187000
+      },
+      {
+        "start_ms": 573000,
+        "end_ms": 586000
+      }
+    ]
+  }
+]

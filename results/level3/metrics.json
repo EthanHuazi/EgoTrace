@@ -1,0 +1,562 @@
+{
+  "assessment_status": "final",
+  "overall": {
+    "questions": 30,
+    "executed": 30,
+    "accuracy": {
+      "hits": 4,
+      "eligible": 30,
+      "rate": 0.13333333333333333
+    },
+    "recall_at_1": {
+      "hits": 9,
+      "eligible": 28,
+      "rate": 0.32142857142857145
+    },
+    "recall_at_5": {
+      "hits": 17,
+      "eligible": 22,
+      "rate": 0.7727272727272727
+    },
+    "wall_seconds": {
+      "count": 30,
+      "mean": 7.353340233333333,
+      "median": 6.376966
+    },
+    "processing_ms": {
+      "count": 30,
+      "mean": 6735.3,
+      "median": 5588.5
+    },
+    "statuses": {
+      "done": 30
+    }
+  },
+  "visually_verified": {
+    "questions": 17,
+    "executed": 17,
+    "accuracy": {
+      "hits": 4,
+      "eligible": 17,
+      "rate": 0.23529411764705882
+    },
+    "recall_at_1": {
+      "hits": 5,
+      "eligible": 15,
+      "rate": 0.3333333333333333
+    },
+    "recall_at_5": {
+      "hits": 11,
+      "eligible": 13,
+      "rate": 0.8461538461538461
+    },
+    "wall_seconds": {
+      "count": 17,
+      "mean": 8.703735647058824,
+      "median": 9.086849
+    },
+    "processing_ms": {
+      "count": 17,
+      "mean": 8075.588235294118,
+      "median": 8769
+    },
+    "statuses": {
+      "done": 17
+    }
+  },
+  "human_audio_verified": {
+    "questions": 13,
+    "executed": 13,
+    "accuracy": {
+      "hits": 0,
+      "eligible": 13,
+      "rate": 0.0
+    },
+    "recall_at_1": {
+      "hits": 4,
+      "eligible": 13,
+      "rate": 0.3076923076923077
+    },
+    "recall_at_5": {
+      "hits": 6,
+      "eligible": 9,
+      "rate": 0.6666666666666666
+    },
+    "wall_seconds": {
+      "count": 13,
+      "mean": 5.587438538461538,
+      "median": 4.713914
+    },
+    "processing_ms": {
+      "count": 13,
+      "mean": 4982.615384615385,
+      "median": 4275
+    },
+    "statuses": {
+      "done": 13
+    }
+  },
+  "pending_audio_review": {
+    "questions": 0,
+    "executed": 0,
+    "accuracy": {
+      "hits": 0,
+      "eligible": 0,
+      "rate": null
+    },
+    "recall_at_1": {
+      "hits": 0,
+      "eligible": 0,
+      "rate": null
+    },
+    "recall_at_5": {
+      "hits": 0,
+      "eligible": 0,
+      "rate": null
+    },
+    "wall_seconds": {
+      "count": 0,
+      "mean": null,
+      "median": null
+    },
+    "processing_ms": {
+      "count": 0,
+      "mean": null,
+      "median": null
+    },
+    "statuses": {}
+  },
+  "categories": {
+    "Conversation Recall": {
+      "questions": 10,
+      "executed": 10,
+      "accuracy": {
+        "hits": 0,
+        "eligible": 10,
+        "rate": 0.0
+      },
+      "recall_at_1": {
+        "hits": 4,
+        "eligible": 10,
+        "rate": 0.4
+      },
+      "recall_at_5": {
+        "hits": 5,
+        "eligible": 7,
+        "rate": 0.7142857142857143
+      },
+      "wall_seconds": {
+        "count": 10,
+        "mean": 4.9212153,
+        "median": 4.7186375
+      },
+      "processing_ms": {
+        "count": 10,
+        "mean": 4227.7,
+        "median": 4108.5
+      },
+      "statuses": {
+        "done": 10
+      }
+    },
+    "Life Summary": {
+      "questions": 10,
+      "executed": 10,
+      "accuracy": {
+        "hits": 0,
+        "eligible": 10,
+        "rate": 0.0
+      },
+      "recall_at_1": {
+        "hits": 3,
+        "eligible": 8,
+        "rate": 0.375
+      },
+      "recall_at_5": {
+        "hits": 4,
+        "eligible": 6,
+        "rate": 0.6666666666666666
+      },
+      "wall_seconds": {
+        "count": 10,
+        "mean": 8.4083059,
+        "median": 10.077585
+      },
+      "processing_ms": {
+        "count": 10,
+        "mean": 7864.9,
+        "median": 9543.5
+      },
+      "statuses": {
+        "done": 10
+      }
+    },
+    "Object Finding": {
+      "questions": 10,
+      "executed": 10,
+      "accuracy": {
+        "hits": 4,
+        "eligible": 10,
+        "rate": 0.4
+      },
+      "recall_at_1": {
+        "hits": 2,
+        "eligible": 10,
+        "rate": 0.2
+      },
+      "recall_at_5": {
+        "hits": 8,
+        "eligible": 9,
+        "rate": 0.8888888888888888
+      },
+      "wall_seconds": {
+        "count": 10,
+        "mean": 8.7304995,
+        "median": 8.7140865
+      },
+      "processing_ms": {
+        "count": 10,
+        "mean": 8113.3,
+        "median": 8080.5
+      },
+      "statuses": {
+        "done": 10
+      }
+    }
+  },
+  "videos": {
+    "video_01": {
+      "session_id": "video_60d93dea66864d3da9b596623da34716",
+      "status": "ready",
+      "stage": "ready",
+      "query_ready": true,
+      "original_bytes": 93531609,
+      "finished_build_wall_seconds": 1794.376841,
+      "storage_after_qa": {
+        "disk_usage_kib": 390956
+      },
+      "provider_usage": {
+        "requests": 162,
+        "success": 161,
+        "missing_usage": 0,
+        "input_tokens": 568835,
+        "output_tokens": 57639,
+        "cached_tokens": 22912,
+        "public_price_cny": "0.93917400",
+        "partial_price": false,
+        "by_model": {
+          "qwen3-vl-plus": {
+            "requests": 18,
+            "success": 18,
+            "input_tokens": 241963,
+            "output_tokens": 52579,
+            "cached_tokens": 13312
+          },
+          "text-embedding-v4": {
+            "requests": 14,
+            "success": 14,
+            "input_tokens": 27054,
+            "output_tokens": 0,
+            "cached_tokens": 0
+          },
+          "qwen-plus": {
+            "requests": 67,
+            "success": 67,
+            "input_tokens": 51382,
+            "output_tokens": 4682,
+            "cached_tokens": 9600
+          },
+          "tongyi-embedding-vision-plus-2026-03-06": {
+            "requests": 63,
+            "success": 62,
+            "input_tokens": 248436,
+            "output_tokens": 378,
+            "cached_tokens": 0,
+            "HTTP 0": 1
+          }
+        }
+      },
+      "asr": {
+        "provider": "iflytek",
+        "xfyun_task_id": "261212191751160946527415",
+        "segment_count": 18,
+        "created_at": "2026-12-12T11:17:57.740724+00:00",
+        "audio_input_seconds": 480.0029375
+      }
+    },
+    "video_02": {
+      "session_id": "video_0db402f1075641708138af73b4344e07",
+      "status": "ready",
+      "stage": "ready",
+      "query_ready": true,
+      "original_bytes": 93528733,
+      "finished_build_wall_seconds": 1142.977145,
+      "storage_after_qa": {
+        "disk_usage_kib": 423884
+      },
+      "provider_usage": {
+        "requests": 144,
+        "success": 144,
+        "missing_usage": 0,
+        "input_tokens": 541591,
+        "output_tokens": 66524,
+        "cached_tokens": 11008,
+        "public_price_cny": "1.04274748",
+        "partial_price": false,
+        "by_model": {
+          "qwen3-vl-plus": {
+            "requests": 20,
+            "success": 20,
+            "input_tokens": 268886,
+            "output_tokens": 61887,
+            "cached_tokens": 0
+          },
+          "qwen-plus": {
+            "requests": 71,
+            "success": 71,
+            "input_tokens": 56247,
+            "output_tokens": 4405,
+            "cached_tokens": 11008
+          },
+          "tongyi-embedding-vision-plus-2026-03-06": {
+            "requests": 45,
+            "success": 45,
+            "input_tokens": 201804,
+            "output_tokens": 232,
+            "cached_tokens": 0
+          },
+          "text-embedding-v4": {
+            "requests": 8,
+            "success": 8,
+            "input_tokens": 14654,
+            "output_tokens": 0,
+            "cached_tokens": 0
+          }
+        }
+      },
+      "asr": {
+        "provider": "iflytek",
+        "xfyun_task_id": "261212194854273142155558",
+        "segment_count": 34,
+        "created_at": "2026-12-12T11:49:01.060289+00:00",
+        "audio_input_seconds": 540.00325
+      }
+    },
+    "video_03": {
+      "session_id": "video_a402d99571cb4d3e835b8661b8dabb75",
+      "status": "ready",
+      "stage": "ready",
+      "query_ready": true,
+      "original_bytes": 93516627,
+      "finished_build_wall_seconds": 1074.680507,
+      "storage_after_qa": {
+        "disk_usage_kib": 491452
+      },
+      "provider_usage": {
+        "requests": 146,
+        "success": 146,
+        "missing_usage": 0,
+        "input_tokens": 567147,
+        "output_tokens": 69487,
+        "cached_tokens": 6912,
+        "public_price_cny": "1.08694882",
+        "partial_price": false,
+        "by_model": {
+          "qwen3-vl-plus": {
+            "requests": 20,
+            "success": 20,
+            "input_tokens": 268895,
+            "output_tokens": 64910,
+            "cached_tokens": 0
+          },
+          "qwen-plus": {
+            "requests": 67,
+            "success": 67,
+            "input_tokens": 52145,
+            "output_tokens": 4304,
+            "cached_tokens": 6912
+          },
+          "tongyi-embedding-vision-plus-2026-03-06": {
+            "requests": 52,
+            "success": 52,
+            "input_tokens": 230346,
+            "output_tokens": 273,
+            "cached_tokens": 0
+          },
+          "text-embedding-v4": {
+            "requests": 7,
+            "success": 7,
+            "input_tokens": 15761,
+            "output_tokens": 0,
+            "cached_tokens": 0
+          }
+        }
+      },
+      "asr": {
+        "provider": "iflytek",
+        "xfyun_task_id": "261212200915014755248555",
+        "segment_count": 32,
+        "created_at": "2026-12-12T12:09:21.694394+00:00",
+        "audio_input_seconds": 600.003625
+      }
+    },
+    "video_04": {
+      "session_id": "video_db666bdc6c4040618bc2305994be3785",
+      "status": "ready",
+      "stage": "ready",
+      "query_ready": true,
+      "original_bytes": 93478161,
+      "finished_build_wall_seconds": 927.886799,
+      "storage_after_qa": {
+        "disk_usage_kib": 430164
+      },
+      "provider_usage": {
+        "requests": 119,
+        "success": 118,
+        "missing_usage": 0,
+        "input_tokens": 454163,
+        "output_tokens": 52295,
+        "cached_tokens": 5120,
+        "public_price_cny": "0.82166640",
+        "partial_price": false,
+        "by_model": {
+          "qwen3-vl-plus": {
+            "requests": 16,
+            "success": 16,
+            "input_tokens": 215116,
+            "output_tokens": 46583,
+            "cached_tokens": 0
+          },
+          "qwen-plus": {
+            "requests": 56,
+            "success": 56,
+            "input_tokens": 44919,
+            "output_tokens": 5499,
+            "cached_tokens": 5120
+          },
+          "tongyi-embedding-vision-plus-2026-03-06": {
+            "requests": 42,
+            "success": 41,
+            "input_tokens": 182106,
+            "output_tokens": 213,
+            "cached_tokens": 0,
+            "HTTP 0": 1
+          },
+          "text-embedding-v4": {
+            "requests": 5,
+            "success": 5,
+            "input_tokens": 12022,
+            "output_tokens": 0,
+            "cached_tokens": 0
+          }
+        }
+      },
+      "asr": {
+        "provider": "iflytek",
+        "xfyun_task_id": "261212202756846476594752",
+        "segment_count": 15,
+        "created_at": "2026-12-12T12:28:01.374810+00:00",
+        "audio_input_seconds": 480.0029375
+      }
+    },
+    "video_05": {
+      "session_id": "video_0d51c6f3bdb4488bb5964daca6e7cee0",
+      "status": "ready",
+      "stage": "ready",
+      "query_ready": true,
+      "original_bytes": 93445118,
+      "finished_build_wall_seconds": 1066.615103,
+      "storage_after_qa": {
+        "disk_usage_kib": 526916
+      },
+      "provider_usage": {
+        "requests": 147,
+        "success": 147,
+        "missing_usage": 0,
+        "input_tokens": 567331,
+        "output_tokens": 66576,
+        "cached_tokens": 5504,
+        "public_price_cny": "1.04298024",
+        "partial_price": false,
+        "by_model": {
+          "qwen3-vl-plus": {
+            "requests": 20,
+            "success": 20,
+            "input_tokens": 268895,
+            "output_tokens": 59893,
+            "cached_tokens": 0
+          },
+          "qwen-plus": {
+            "requests": 68,
+            "success": 68,
+            "input_tokens": 55406,
+            "output_tokens": 6419,
+            "cached_tokens": 5504
+          },
+          "tongyi-embedding-vision-plus-2026-03-06": {
+            "requests": 51,
+            "success": 51,
+            "input_tokens": 226728,
+            "output_tokens": 264,
+            "cached_tokens": 0
+          },
+          "text-embedding-v4": {
+            "requests": 8,
+            "success": 8,
+            "input_tokens": 16302,
+            "output_tokens": 0,
+            "cached_tokens": 0
+          }
+        }
+      },
+      "asr": {
+        "provider": "iflytek",
+        "xfyun_task_id": "261212204455840880823107",
+        "segment_count": 24,
+        "created_at": "2026-12-12T12:45:02.087044+00:00",
+        "audio_input_seconds": 600.003625
+      }
+    }
+  },
+  "total_provider_usage": {
+    "requests": 840,
+    "success": 838,
+    "missing_usage": 0,
+    "input_tokens": 3146695,
+    "output_tokens": 320626,
+    "cached_tokens": 51456,
+    "public_price_cny": "5.38173074",
+    "partial_price": false,
+    "by_model": {
+      "qwen3-vl-plus": {
+        "requests": 122,
+        "success": 122,
+        "input_tokens": 1409391,
+        "output_tokens": 293678,
+        "cached_tokens": 13312
+      },
+      "text-embedding-v4": {
+        "requests": 95,
+        "success": 95,
+        "input_tokens": 144498,
+        "output_tokens": 0,
+        "cached_tokens": 0
+      },
+      "qwen-plus": {
+        "requests": 352,
+        "success": 352,
+        "input_tokens": 502765,
+        "output_tokens": 25570,
+        "cached_tokens": 38144
+      },
+      "tongyi-embedding-vision-plus-2026-03-06": {
+        "requests": 271,
+        "success": 269,
+        "input_tokens": 1090041,
+        "output_tokens": 1378,
+        "cached_tokens": 0,
+        "HTTP 0": 2
+      }
+    }
+  }
+}

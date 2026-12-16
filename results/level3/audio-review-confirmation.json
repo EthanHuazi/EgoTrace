@@ -1,0 +1,23 @@
+{
+  "review_date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "review_source": "user_reported_human_listening",
+  "confirmation": "所有题目与核对内容一致",
+  "confirmed_question_ids": [
+    "Q03",
+    "Q04",
+    "Q06",
+    "Q09",
+    "Q10",
+    "Q12",
+    "Q15",
+    "Q16",
+    "Q21",
+    "Q22",
+    "Q27",
+    "Q28",
+    "Q30"
+  ],
+  "frozen_questions_sha256": "ff4103452923a8f255d8ae22ab05d9eff46c7227a1fb904e5868d8c08b2c9fd8",
+  "answer_or_evidence_revision_required": false
+}

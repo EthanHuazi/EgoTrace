@@ -1,0 +1,25 @@
+services:
+  backend-api:
+    env_file: !reset []
+    environment:
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+    volumes: !reset []
+    ports: !reset []
+  backend-workers:
+    env_file: !reset []
+    environment:
+      OPENAI_API_KEY: ""
+    volumes: !reset []
+  frontend:
+    image: lightmem-ego-frontend:latest
+    build: !reset null
+    ports: !override
+      - "127.0.0.1:18081:80"
+    networks:
+      - default
+      - host_access
+networks:
+  default:
+    internal: true
+  host_access: {}
